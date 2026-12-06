@@ -1,0 +1,7 @@
+# Sorties brutes et captures non floutées : jamais publiées
+captures/brut/
+
+# Notes perso (liste de captures, rappels)
+CAPTURES.md
+
+__pycache__/
